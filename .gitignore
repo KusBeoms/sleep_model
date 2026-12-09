@@ -1,0 +1,25 @@
+# Claude Code
+.omc/
+.claude/
+
+# Visual Studio Code
+.vscode/
+
+# Private Health Data (원본 내보내기)
+apple_health_export/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 재생성 가능한 모델 파일
+sleep_model.joblib
+
+# macOS
+.DS_Store
+
+# 개인 건강 데이터 CSV (팀즈로만 제출)
+sleep_input.csv
+sleep_preprocessed.csv
+results_*.csv
